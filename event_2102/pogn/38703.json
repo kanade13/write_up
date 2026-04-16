@@ -1,0 +1,33 @@
+{
+  "source": "ctftime",
+  "collected_at": "2026-04-16T04:08:35.861724+00:00",
+  "cleaned_at": "2026-04-16T05:02:33.256142+00:00",
+  "event_id": "2102",
+  "event_name": "LA CTF 2024",
+  "task": {
+    "name": "pogn",
+    "url": "https://ctftime.org/task/27732",
+    "points": "388",
+    "tags": [
+      "game",
+      "web",
+      "websocket"
+    ],
+    "writeups_count": "1"
+  },
+  "writeup": {
+    "writeup_url": "https://ctftime.org/writeup/38703",
+    "rating": "not rated",
+    "author_team": "Davidpb"
+  },
+  "writeup_url": "https://ctftime.org/writeup/38703",
+  "final_url": "https://ctftime.org/writeup/38703",
+  "page_title": "CTFtime.org / LA CTF 2024 / pogn / Writeup",
+  "source_raw_path": "/home/llm_ctf_automation/write_up_collection/raw_write_up/event_2102/pogn/38703.json",
+  "content_selector": "div.well",
+  "char_count": 2288,
+  "passes_length_filter": true,
+  "markdown_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_2102/pogn/38703.md",
+  "markdown_with_urls_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_2102/pogn/38703.with_urls.md",
+  "metadata_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_2102/pogn/38703.json"
+}

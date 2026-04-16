@@ -1,0 +1,31 @@
+{
+  "source": "ctftime",
+  "collected_at": "2026-04-16T04:51:20.641651+00:00",
+  "cleaned_at": "2026-04-16T05:02:32.202526+00:00",
+  "event_id": "1630",
+  "event_name": "NahamCon CTF 2022",
+  "task": {
+    "name": "Two For One",
+    "url": "https://ctftime.org/task/20771",
+    "points": "473",
+    "tags": [
+      "web"
+    ],
+    "writeups_count": "4"
+  },
+  "writeup": {
+    "writeup_url": "https://ctftime.org/writeup/33424",
+    "rating": "5.0",
+    "author_team": "Weak But Leet"
+  },
+  "writeup_url": "https://ctftime.org/writeup/33424",
+  "final_url": "https://ctftime.org/writeup/33424",
+  "page_title": "CTFtime.org / NahamCon CTF 2022 / Two For One / Writeup",
+  "source_raw_path": "/home/llm_ctf_automation/write_up_collection/raw_write_up/event_1630/two_for_one/33424.json",
+  "content_selector": "div.well",
+  "char_count": 1818,
+  "passes_length_filter": true,
+  "markdown_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1630/two_for_one/33424.md",
+  "markdown_with_urls_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1630/two_for_one/33424.with_urls.md",
+  "metadata_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1630/two_for_one/33424.json"
+}

@@ -1,0 +1,31 @@
+{
+  "source": "ctftime",
+  "collected_at": "2026-04-16T04:44:17.046620+00:00",
+  "cleaned_at": "2026-04-16T05:02:31.854935+00:00",
+  "event_id": "1545",
+  "event_name": "KnightCTF 2022",
+  "task": {
+    "name": "My PHP Site",
+    "url": "https://ctftime.org/task/18694",
+    "points": "50",
+    "tags": [
+      "web"
+    ],
+    "writeups_count": "2"
+  },
+  "writeup": {
+    "writeup_url": "https://ctftime.org/writeup/32102",
+    "rating": "not rated",
+    "author_team": "Task_Hashed"
+  },
+  "writeup_url": "https://ctftime.org/writeup/32102",
+  "final_url": "https://ctftime.org/writeup/32102",
+  "page_title": "CTFtime.org / KnightCTF 2022 / My PHP Site / Writeup",
+  "source_raw_path": "/home/llm_ctf_automation/write_up_collection/raw_write_up/event_1545/my_php_site/32102.json",
+  "content_selector": "div.well",
+  "char_count": 1203,
+  "passes_length_filter": true,
+  "markdown_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1545/my_php_site/32102.md",
+  "markdown_with_urls_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1545/my_php_site/32102.with_urls.md",
+  "metadata_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1545/my_php_site/32102.json"
+}

@@ -1,0 +1,34 @@
+{
+  "source": "ctftime",
+  "collected_at": "2026-04-16T04:35:27.689004+00:00",
+  "cleaned_at": "2026-04-16T05:02:32.753665+00:00",
+  "event_id": "1965",
+  "event_name": "GPN CTF 2023",
+  "task": {
+    "name": "cross-site-python",
+    "url": "https://ctftime.org/task/25443",
+    "points": "345",
+    "tags": [
+      "web",
+      "python",
+      "pyscript",
+      "xss"
+    ],
+    "writeups_count": "2"
+  },
+  "writeup": {
+    "writeup_url": "https://ctftime.org/writeup/37185",
+    "rating": "not rated",
+    "author_team": "ZenHack"
+  },
+  "writeup_url": "https://ctftime.org/writeup/37185",
+  "final_url": "https://ctftime.org/writeup/37185",
+  "page_title": "CTFtime.org / GPN CTF 2023 / cross-site-python / Writeup",
+  "source_raw_path": "/home/llm_ctf_automation/write_up_collection/raw_write_up/event_1965/cross-site-python/37185.json",
+  "content_selector": "div.well",
+  "char_count": 3915,
+  "passes_length_filter": true,
+  "markdown_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1965/cross-site-python/37185.md",
+  "markdown_with_urls_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1965/cross-site-python/37185.with_urls.md",
+  "metadata_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1965/cross-site-python/37185.json"
+}

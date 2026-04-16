@@ -1,0 +1,31 @@
+{
+  "source": "ctftime",
+  "collected_at": "2026-04-16T04:52:40.023340+00:00",
+  "cleaned_at": "2026-04-16T05:02:32.282921+00:00",
+  "event_id": "1641",
+  "event_name": "Google Capture The Flag 2022",
+  "task": {
+    "name": "Log4J",
+    "url": "https://ctftime.org/task/22899",
+    "points": "119",
+    "tags": [
+      "web"
+    ],
+    "writeups_count": "4"
+  },
+  "writeup": {
+    "writeup_url": "https://ctftime.org/writeup/34548",
+    "rating": "4.0",
+    "author_team": "CyberNorth"
+  },
+  "writeup_url": "https://ctftime.org/writeup/34548",
+  "final_url": "https://ctftime.org/writeup/34548",
+  "page_title": "CTFtime.org / Google Capture The Flag 2022 / Log4J / Writeup",
+  "source_raw_path": "/home/llm_ctf_automation/write_up_collection/raw_write_up/event_1641/log4j/34548.json",
+  "content_selector": "div.well",
+  "char_count": 5447,
+  "passes_length_filter": true,
+  "markdown_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1641/log4j/34548.md",
+  "markdown_with_urls_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1641/log4j/34548.with_urls.md",
+  "metadata_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1641/log4j/34548.json"
+}

@@ -1,0 +1,31 @@
+{
+  "source": "ctftime",
+  "collected_at": "2026-04-16T05:00:18.848772+00:00",
+  "cleaned_at": "2026-04-16T05:02:31.332104+00:00",
+  "event_id": "1281",
+  "event_name": "NahamCon CTF 2021",
+  "task": {
+    "name": "AgentTester",
+    "url": "https://ctftime.org/task/14927",
+    "points": "Dynamic",
+    "tags": [
+      "web"
+    ],
+    "writeups_count": "5"
+  },
+  "writeup": {
+    "writeup_url": "https://ctftime.org/writeup/26378",
+    "rating": "not rated",
+    "author_team": "ripp3rs"
+  },
+  "writeup_url": "https://ctftime.org/writeup/26378",
+  "final_url": "https://ctftime.org/writeup/26378",
+  "page_title": "CTFtime.org / NahamCon CTF 2021 / AgentTester / Writeup",
+  "source_raw_path": "/home/llm_ctf_automation/write_up_collection/raw_write_up/event_1281/agenttester/26378.json",
+  "content_selector": "div.well",
+  "char_count": 22228,
+  "passes_length_filter": true,
+  "markdown_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1281/agenttester/26378.md",
+  "markdown_with_urls_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1281/agenttester/26378.with_urls.md",
+  "metadata_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1281/agenttester/26378.json"
+}

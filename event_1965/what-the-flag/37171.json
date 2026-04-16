@@ -1,0 +1,34 @@
+{
+  "source": "ctftime",
+  "collected_at": "2026-04-16T04:36:02.765192+00:00",
+  "cleaned_at": "2026-04-16T05:02:32.796661+00:00",
+  "event_id": "1965",
+  "event_name": "GPN CTF 2023",
+  "task": {
+    "name": "what-the-flag",
+    "url": "https://ctftime.org/task/25442",
+    "points": "238",
+    "tags": [
+      "rev",
+      "web",
+      "brainfuck",
+      "jsfuck"
+    ],
+    "writeups_count": "1"
+  },
+  "writeup": {
+    "writeup_url": "https://ctftime.org/writeup/37171",
+    "rating": "not rated",
+    "author_team": "CarpeDien"
+  },
+  "writeup_url": "https://ctftime.org/writeup/37171",
+  "final_url": "https://ctftime.org/writeup/37171",
+  "page_title": "CTFtime.org / GPN CTF 2023 / what-the-flag / Writeup",
+  "source_raw_path": "/home/llm_ctf_automation/write_up_collection/raw_write_up/event_1965/what-the-flag/37171.json",
+  "content_selector": "div.well",
+  "char_count": 5130,
+  "passes_length_filter": true,
+  "markdown_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1965/what-the-flag/37171.md",
+  "markdown_with_urls_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1965/what-the-flag/37171.with_urls.md",
+  "metadata_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1965/what-the-flag/37171.json"
+}

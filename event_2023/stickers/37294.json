@@ -1,0 +1,31 @@
+{
+  "source": "ctftime",
+  "collected_at": "2026-04-16T04:18:33.326494+00:00",
+  "cleaned_at": "2026-04-16T05:02:32.968300+00:00",
+  "event_id": "2023",
+  "event_name": "NahamCon CTF 2023",
+  "task": {
+    "name": "Stickers",
+    "url": "https://ctftime.org/task/25648",
+    "points": "380",
+    "tags": [
+      "web"
+    ],
+    "writeups_count": "3"
+  },
+  "writeup": {
+    "writeup_url": "https://ctftime.org/writeup/37294",
+    "rating": "not rated",
+    "author_team": "CryptoCat"
+  },
+  "writeup_url": "https://ctftime.org/writeup/37294",
+  "final_url": "https://ctftime.org/writeup/37294",
+  "page_title": "CTFtime.org / NahamCon CTF 2023 / Stickers / Writeup",
+  "source_raw_path": "/home/llm_ctf_automation/write_up_collection/raw_write_up/event_2023/stickers/37294.json",
+  "content_selector": "div.well",
+  "char_count": 1765,
+  "passes_length_filter": true,
+  "markdown_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_2023/stickers/37294.md",
+  "markdown_with_urls_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_2023/stickers/37294.with_urls.md",
+  "metadata_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_2023/stickers/37294.json"
+}

@@ -1,0 +1,33 @@
+{
+  "source": "ctftime",
+  "collected_at": "2026-04-16T04:17:10.487026+00:00",
+  "cleaned_at": "2026-04-16T05:02:33.575326+00:00",
+  "event_id": "2584",
+  "event_name": "TUCTF 2024",
+  "task": {
+    "name": "Med Graph",
+    "url": "https://ctftime.org/task/29920",
+    "points": "50",
+    "tags": [
+      "graphql",
+      "web",
+      "crackstation"
+    ],
+    "writeups_count": "1"
+  },
+  "writeup": {
+    "writeup_url": "https://ctftime.org/writeup/39831",
+    "rating": "not rated",
+    "author_team": "Hakierspejs"
+  },
+  "writeup_url": "https://ctftime.org/writeup/39831",
+  "final_url": "https://ctftime.org/writeup/39831",
+  "page_title": "CTFtime.org / TUCTF 2024 / Med Graph / Writeup",
+  "source_raw_path": "/home/llm_ctf_automation/write_up_collection/raw_write_up/event_2584/med_graph/39831.json",
+  "content_selector": "div.well",
+  "char_count": 3207,
+  "passes_length_filter": true,
+  "markdown_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_2584/med_graph/39831.md",
+  "markdown_with_urls_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_2584/med_graph/39831.with_urls.md",
+  "metadata_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_2584/med_graph/39831.json"
+}

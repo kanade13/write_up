@@ -1,0 +1,31 @@
+{
+  "source": "ctftime",
+  "collected_at": "2026-04-16T04:19:31.102471+00:00",
+  "cleaned_at": "2026-04-16T05:02:32.944600+00:00",
+  "event_id": "2023",
+  "event_name": "NahamCon CTF 2023",
+  "task": {
+    "name": "Marmalade 5",
+    "url": "https://ctftime.org/task/25646",
+    "points": "322",
+    "tags": [
+      "web"
+    ],
+    "writeups_count": "2"
+  },
+  "writeup": {
+    "writeup_url": "https://ctftime.org/writeup/37303",
+    "rating": "5.0",
+    "author_team": "Davidpb"
+  },
+  "writeup_url": "https://ctftime.org/writeup/37303",
+  "final_url": "https://ctftime.org/writeup/37303",
+  "page_title": "CTFtime.org / NahamCon CTF 2023 / Marmalade 5 / Writeup",
+  "source_raw_path": "/home/llm_ctf_automation/write_up_collection/raw_write_up/event_2023/marmalade_5/37303.json",
+  "content_selector": "div.well",
+  "char_count": 2156,
+  "passes_length_filter": true,
+  "markdown_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_2023/marmalade_5/37303.md",
+  "markdown_with_urls_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_2023/marmalade_5/37303.with_urls.md",
+  "metadata_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_2023/marmalade_5/37303.json"
+}

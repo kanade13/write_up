@@ -1,0 +1,31 @@
+{
+  "source": "ctftime",
+  "collected_at": "2026-04-16T04:11:34.033835+00:00",
+  "cleaned_at": "2026-04-16T05:02:33.295336+00:00",
+  "event_id": "2102",
+  "event_name": "LA CTF 2024",
+  "task": {
+    "name": "terms-and-conditions",
+    "url": "https://ctftime.org/task/27669",
+    "points": "106",
+    "tags": [
+      "web"
+    ],
+    "writeups_count": "8"
+  },
+  "writeup": {
+    "writeup_url": "https://ctftime.org/writeup/38700",
+    "rating": "5.0",
+    "author_team": "Davidpb"
+  },
+  "writeup_url": "https://ctftime.org/writeup/38700",
+  "final_url": "https://ctftime.org/writeup/38700",
+  "page_title": "CTFtime.org / LA CTF 2024 / terms-and-conditions / Writeup",
+  "source_raw_path": "/home/llm_ctf_automation/write_up_collection/raw_write_up/event_2102/terms-and-conditions/38700.json",
+  "content_selector": "div.well",
+  "char_count": 2084,
+  "passes_length_filter": true,
+  "markdown_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_2102/terms-and-conditions/38700.md",
+  "markdown_with_urls_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_2102/terms-and-conditions/38700.with_urls.md",
+  "metadata_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_2102/terms-and-conditions/38700.json"
+}

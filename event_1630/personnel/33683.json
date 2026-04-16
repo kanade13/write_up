@@ -1,0 +1,31 @@
+{
+  "source": "ctftime",
+  "collected_at": "2026-04-16T04:46:51.178838+00:00",
+  "cleaned_at": "2026-04-16T05:02:32.190207+00:00",
+  "event_id": "1630",
+  "event_name": "NahamCon CTF 2022",
+  "task": {
+    "name": "Personnel",
+    "url": "https://ctftime.org/task/20928",
+    "points": "50",
+    "tags": [
+      "web"
+    ],
+    "writeups_count": "3"
+  },
+  "writeup": {
+    "writeup_url": "https://ctftime.org/writeup/33683",
+    "rating": "not rated",
+    "author_team": "EoE-S73M"
+  },
+  "writeup_url": "https://ctftime.org/writeup/33683",
+  "final_url": "https://ctftime.org/writeup/33683",
+  "page_title": "CTFtime.org / NahamCon CTF 2022 / Personnel / Writeup",
+  "source_raw_path": "/home/llm_ctf_automation/write_up_collection/raw_write_up/event_1630/personnel/33683.json",
+  "content_selector": "div.well",
+  "char_count": 1623,
+  "passes_length_filter": true,
+  "markdown_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1630/personnel/33683.md",
+  "markdown_with_urls_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1630/personnel/33683.with_urls.md",
+  "metadata_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1630/personnel/33683.json"
+}

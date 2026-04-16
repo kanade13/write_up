@@ -1,0 +1,31 @@
+{
+  "source": "ctftime",
+  "collected_at": "2026-04-16T04:14:44.198346+00:00",
+  "cleaned_at": "2026-04-16T05:02:33.468563+00:00",
+  "event_id": "2364",
+  "event_name": "NahamCon CTF 2024",
+  "task": {
+    "name": "All About Robots",
+    "url": "https://ctftime.org/task/28489",
+    "points": "",
+    "tags": [
+      "web"
+    ],
+    "writeups_count": "3"
+  },
+  "writeup": {
+    "writeup_url": "https://ctftime.org/writeup/39170",
+    "rating": "4.0",
+    "author_team": "UseTheSwartz"
+  },
+  "writeup_url": "https://ctftime.org/writeup/39170",
+  "final_url": "https://ctftime.org/writeup/39170",
+  "page_title": "CTFtime.org / NahamCon CTF 2024 / All About Robots / Writeup",
+  "source_raw_path": "/home/llm_ctf_automation/write_up_collection/raw_write_up/event_2364/all_about_robots/39170.json",
+  "content_selector": "div.well",
+  "char_count": 1461,
+  "passes_length_filter": true,
+  "markdown_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_2364/all_about_robots/39170.md",
+  "markdown_with_urls_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_2364/all_about_robots/39170.with_urls.md",
+  "metadata_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_2364/all_about_robots/39170.json"
+}

@@ -1,0 +1,32 @@
+{
+  "source": "ctftime",
+  "collected_at": "2026-04-16T04:54:46.587959+00:00",
+  "cleaned_at": "2026-04-16T05:02:31.658736+00:00",
+  "event_id": "1318",
+  "event_name": "Google Capture The Flag 2021",
+  "task": {
+    "name": "Secdriven",
+    "url": "https://ctftime.org/task/16543",
+    "points": "500",
+    "tags": [
+      "web",
+      "side-channel"
+    ],
+    "writeups_count": "1"
+  },
+  "writeup": {
+    "writeup_url": "https://ctftime.org/writeup/29310",
+    "rating": "5.0",
+    "author_team": "Google CTF"
+  },
+  "writeup_url": "https://ctftime.org/writeup/29310",
+  "final_url": "https://ctftime.org/writeup/29310",
+  "page_title": "CTFtime.org / Google Capture The Flag 2021 / Secdriven / Writeup",
+  "source_raw_path": "/home/llm_ctf_automation/write_up_collection/raw_write_up/event_1318/secdriven/29310.json",
+  "content_selector": "div.well",
+  "char_count": 7350,
+  "passes_length_filter": true,
+  "markdown_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1318/secdriven/29310.md",
+  "markdown_with_urls_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1318/secdriven/29310.with_urls.md",
+  "metadata_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1318/secdriven/29310.json"
+}

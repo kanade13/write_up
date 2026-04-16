@@ -1,0 +1,31 @@
+{
+  "source": "ctftime",
+  "collected_at": "2026-04-16T04:54:01.758385+00:00",
+  "cleaned_at": "2026-04-16T05:02:31.570580+00:00",
+  "event_id": "1318",
+  "event_name": "Google Capture The Flag 2021",
+  "task": {
+    "name": "Empty LS",
+    "url": "https://ctftime.org/task/16573",
+    "points": "288pt",
+    "tags": [
+      "web"
+    ],
+    "writeups_count": "3"
+  },
+  "writeup": {
+    "writeup_url": "https://ctftime.org/writeup/29355",
+    "rating": "not rated",
+    "author_team": "andmed"
+  },
+  "writeup_url": "https://ctftime.org/writeup/29355",
+  "final_url": "https://ctftime.org/writeup/29355",
+  "page_title": "CTFtime.org / Google Capture The Flag 2021 / Empty LS / Writeup",
+  "source_raw_path": "/home/llm_ctf_automation/write_up_collection/raw_write_up/event_1318/empty_ls/29355.json",
+  "content_selector": "div.well",
+  "char_count": 1244,
+  "passes_length_filter": true,
+  "markdown_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1318/empty_ls/29355.md",
+  "markdown_with_urls_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1318/empty_ls/29355.with_urls.md",
+  "metadata_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1318/empty_ls/29355.json"
+}

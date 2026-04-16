@@ -1,0 +1,32 @@
+{
+  "source": "ctftime",
+  "collected_at": "2026-04-16T05:01:33.517768+00:00",
+  "cleaned_at": "2026-04-16T05:02:31.466511+00:00",
+  "event_id": "1281",
+  "event_name": "NahamCon CTF 2021",
+  "task": {
+    "name": "$Echo",
+    "url": "https://ctftime.org/task/14916",
+    "points": "",
+    "tags": [
+      "easy",
+      "web"
+    ],
+    "writeups_count": "4"
+  },
+  "writeup": {
+    "writeup_url": "https://ctftime.org/writeup/26353",
+    "rating": "5.0",
+    "author_team": "xnomas"
+  },
+  "writeup_url": "https://ctftime.org/writeup/26353",
+  "final_url": "https://ctftime.org/writeup/26353",
+  "page_title": "CTFtime.org / NahamCon CTF 2021 / $Echo / Writeup",
+  "source_raw_path": "/home/llm_ctf_automation/write_up_collection/raw_write_up/event_1281/echo/26353.json",
+  "content_selector": "div.well",
+  "char_count": 1427,
+  "passes_length_filter": true,
+  "markdown_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1281/echo/26353.md",
+  "markdown_with_urls_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1281/echo/26353.with_urls.md",
+  "metadata_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1281/echo/26353.json"
+}

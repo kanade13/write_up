@@ -1,0 +1,32 @@
+{
+  "source": "ctftime",
+  "collected_at": "2026-04-16T04:49:13.739482+00:00",
+  "cleaned_at": "2026-04-16T05:02:32.078523+00:00",
+  "event_id": "1630",
+  "event_name": "NahamCon CTF 2022",
+  "task": {
+    "name": "Flaskmetal Alchemist",
+    "url": "https://ctftime.org/task/20828",
+    "points": "168",
+    "tags": [
+      "web",
+      "medium"
+    ],
+    "writeups_count": "5"
+  },
+  "writeup": {
+    "writeup_url": "https://ctftime.org/writeup/33462",
+    "rating": "not rated",
+    "author_team": "meraxes"
+  },
+  "writeup_url": "https://ctftime.org/writeup/33462",
+  "final_url": "https://ctftime.org/writeup/33462",
+  "page_title": "CTFtime.org / NahamCon CTF 2022 / Flaskmetal Alchemist / Writeup",
+  "source_raw_path": "/home/llm_ctf_automation/write_up_collection/raw_write_up/event_1630/flaskmetal_alchemist/33462.json",
+  "content_selector": "div.well",
+  "char_count": 5055,
+  "passes_length_filter": true,
+  "markdown_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1630/flaskmetal_alchemist/33462.md",
+  "markdown_with_urls_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1630/flaskmetal_alchemist/33462.with_urls.md",
+  "metadata_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1630/flaskmetal_alchemist/33462.json"
+}

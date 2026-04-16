@@ -1,0 +1,31 @@
+{
+  "source": "ctftime",
+  "collected_at": "2026-04-16T04:20:38.929915+00:00",
+  "cleaned_at": "2026-04-16T05:02:32.872807+00:00",
+  "event_id": "2023",
+  "event_name": "NahamCon CTF 2023",
+  "task": {
+    "name": "Hidden Figures",
+    "url": "https://ctftime.org/task/25645",
+    "points": "398",
+    "tags": [
+      "web"
+    ],
+    "writeups_count": "3"
+  },
+  "writeup": {
+    "writeup_url": "https://ctftime.org/writeup/37297",
+    "rating": "not rated",
+    "author_team": "CryptoCat"
+  },
+  "writeup_url": "https://ctftime.org/writeup/37297",
+  "final_url": "https://ctftime.org/writeup/37297",
+  "page_title": "CTFtime.org / NahamCon CTF 2023 / Hidden Figures / Writeup",
+  "source_raw_path": "/home/llm_ctf_automation/write_up_collection/raw_write_up/event_2023/hidden_figures/37297.json",
+  "content_selector": "div.well",
+  "char_count": 1580,
+  "passes_length_filter": true,
+  "markdown_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_2023/hidden_figures/37297.md",
+  "markdown_with_urls_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_2023/hidden_figures/37297.with_urls.md",
+  "metadata_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_2023/hidden_figures/37297.json"
+}

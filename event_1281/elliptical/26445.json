@@ -1,0 +1,32 @@
+{
+  "source": "ctftime",
+  "collected_at": "2026-04-16T04:55:54.786943+00:00",
+  "cleaned_at": "2026-04-16T05:02:31.488041+00:00",
+  "event_id": "1281",
+  "event_name": "NahamCon CTF 2021",
+  "task": {
+    "name": "Elliptical",
+    "url": "https://ctftime.org/task/14983",
+    "points": "Dynamic - 500",
+    "tags": [
+      "cryptography",
+      "web"
+    ],
+    "writeups_count": "1"
+  },
+  "writeup": {
+    "writeup_url": "https://ctftime.org/writeup/26445",
+    "rating": "not rated",
+    "author_team": "Corax"
+  },
+  "writeup_url": "https://ctftime.org/writeup/26445",
+  "final_url": "https://ctftime.org/writeup/26445",
+  "page_title": "CTFtime.org / NahamCon CTF 2021 / Elliptical / Writeup",
+  "source_raw_path": "/home/llm_ctf_automation/write_up_collection/raw_write_up/event_1281/elliptical/26445.json",
+  "content_selector": "div.well",
+  "char_count": 3192,
+  "passes_length_filter": true,
+  "markdown_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1281/elliptical/26445.md",
+  "markdown_with_urls_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1281/elliptical/26445.with_urls.md",
+  "metadata_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1281/elliptical/26445.json"
+}

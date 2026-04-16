@@ -1,0 +1,31 @@
+{
+  "source": "ctftime",
+  "collected_at": "2026-04-16T04:34:32.412232+00:00",
+  "cleaned_at": "2026-04-16T05:02:32.779558+00:00",
+  "event_id": "1965",
+  "event_name": "GPN CTF 2023",
+  "task": {
+    "name": "trusted shop",
+    "url": "https://ctftime.org/task/25466",
+    "points": "714",
+    "tags": [
+      "web"
+    ],
+    "writeups_count": "1"
+  },
+  "writeup": {
+    "writeup_url": "https://ctftime.org/writeup/37177",
+    "rating": "not rated",
+    "author_team": "FAUST"
+  },
+  "writeup_url": "https://ctftime.org/writeup/37177",
+  "final_url": "https://ctftime.org/writeup/37177",
+  "page_title": "CTFtime.org / GPN CTF 2023 / trusted shop / Writeup",
+  "source_raw_path": "/home/llm_ctf_automation/write_up_collection/raw_write_up/event_1965/trusted_shop/37177.json",
+  "content_selector": "div.well",
+  "char_count": 11159,
+  "passes_length_filter": true,
+  "markdown_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1965/trusted_shop/37177.md",
+  "markdown_with_urls_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1965/trusted_shop/37177.with_urls.md",
+  "metadata_path": "/home/llm_ctf_automation/write_up_collection/write_up/event_1965/trusted_shop/37177.json"
+}
